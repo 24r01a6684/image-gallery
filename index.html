@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1>My Responsive Image Gallery</h1>
+        
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="anime">Anime</button>
+            <button class="filter-btn" data-filter="music">Music</button>
+        </div>
+
+        <!-- Image Grid -->
+        <div class="image-grid">
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="image.jpg" alt="Sunset over lake">
+                <div class="caption">Sunset over lake</div>
+            </div>
+            
+            <div class="gallery-item" data-category="city">
+                <img src="second.jpg" alt="Busy city street at sunset">
+                <div class="caption">City street at sunset</div>
+            </div>
+            
+            <div class="gallery-item" data-category="anime">
+                <img src="forth.jpg" alt="Anime girl with headphones">
+                <div class="caption">Anime with headphones</div>
+            </div>
+            
+            <div class="gallery-item" data-category="music"> 
+                <img src="fifth.jpg" alt="Hand playing guitar">
+                <div class="caption">Playing Guitar</div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Gallery Image">
+        <a class="prev-btn">&#10094;</a>
+        <a class="next-btn">&#10095;</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
